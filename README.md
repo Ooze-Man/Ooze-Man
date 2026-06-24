@@ -83,7 +83,7 @@ I’m especially drawn to modern web architecture: **SSR, SSG, ISR, Islands Arch
   <img src="https://img.shields.io/badge/Express-111?style=for-the-badge&logo=express&logoColor=fff" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=fff" />
   <img src="https://img.shields.io/badge/Deno-111?style=for-the-badge&logo=deno&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Go-%2300ADD8.svg?&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" />
 </p>
 
 ### Tooling, Performance & Workflow
@@ -94,7 +94,7 @@ I’m especially drawn to modern web architecture: **SSR, SSG, ISR, Islands Arch
   <img src="https://img.shields.io/badge/Webpack-1C78C0?style=for-the-badge&logo=webpack&logoColor=fff" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=fff" />
   <img src="https://img.shields.io/badge/TurboRepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff" />
+  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=fff" />
 </p>
 
 ### AI-Augmented Engineering
