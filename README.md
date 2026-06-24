@@ -60,7 +60,7 @@ I’m especially drawn to modern web architecture: **SSR, SSG, ISR, Islands Arch
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff" />
   <img src="https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=fff" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-111?style=for-the-badge&logo=nextdotjs&logoColor=fff" />
+  <img src="https://img.shields.io/badge/Solid-2C4F7C?style=for-the-badge&logo=solid&logoColor=fff" />
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=fff" />
   <img src="https://img.shields.io/badge/Qwik-18B6F6?style=for-the-badge&logo=qwik&logoColor=fff" />
   <img src="https://img.shields.io/badge/FreshJS-000?style=for-the-badge&logo=deno&logoColor=fff" />
@@ -83,7 +83,7 @@ I’m especially drawn to modern web architecture: **SSR, SSG, ISR, Islands Arch
   <img src="https://img.shields.io/badge/Express-111?style=for-the-badge&logo=express&logoColor=fff" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=fff" />
   <img src="https://img.shields.io/badge/Deno-111?style=for-the-badge&logo=deno&logoColor=fff" />
-  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=fff" />
+  <img src="https://img.shields.io/badge/Go-%2300ADD8.svg?&logo=go&logoColor=white" />
 </p>
 
 ### Tooling, Performance & Workflow
@@ -94,7 +94,7 @@ I’m especially drawn to modern web architecture: **SSR, SSG, ISR, Islands Arch
   <img src="https://img.shields.io/badge/Webpack-1C78C0?style=for-the-badge&logo=webpack&logoColor=fff" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=fff" />
   <img src="https://img.shields.io/badge/TurboRepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=fff" />
+  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff" />
 </p>
 
 ### AI-Augmented Engineering
