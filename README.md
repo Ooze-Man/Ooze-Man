@@ -95,6 +95,9 @@ I’m especially drawn to modern web architecture: **SSR, SSG, ISR, Islands Arch
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=fff" />
   <img src="https://img.shields.io/badge/TurboRepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=fff" />
   <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=fff" />
+  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=fff" />
+
+  https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=fff
 </p>
 
 ### AI-Augmented Engineering
