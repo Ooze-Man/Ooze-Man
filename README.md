@@ -1,231 +1,276 @@
 <div align="center">
 
-# 👋 Hey, I'm Matt Williams
-
-### Senior Front-End / Software Engineer
-
-#### Performance-focused web engineering • Modern JavaScript architecture • AI-augmented delivery
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=900&lines=I+build+fast%2C+maintainable+web+experiences.;I+care+about+performance%2C+ownership%2C+and+production+quality.;Vue+%E2%86%92+React+%E2%86%92+Astro+%E2%86%92+Qwik+%E2%86%92+the+modern+web.;Systems+mindset.+Product+focus.+AI-assisted+workflow." alt="Typing SVG" />
+<img src="./assets/loman-header.png" width="100%" alt="Loman field notebook" />
 
 <br />
 
-[![GitHub followers](https://img.shields.io/github/followers/Ooze-Man?style=for-the-badge\&logo=github\&label=Followers)](https://github.com/Ooze-Man)
-[![Profile views](https://komarev.com/ghpvc/?username=Ooze-Man\&style=for-the-badge)](https://github.com/Ooze-Man)
-[![Location](https://img.shields.io/badge/Idaho%20Falls-Idaho-4B8BBE?style=for-the-badge\&logo=googlemaps\&logoColor=white)](#)
+### I make things for the web and keep notes along the way.
+
+<img src="https://img.shields.io/badge/software-6D675E?style=flat-square&labelColor=EDE4CF" alt="software" />
+<img src="https://img.shields.io/badge/web%20performance-68705D?style=flat-square&labelColor=EDE4CF" alt="web performance" />
+<img src="https://img.shields.io/badge/frameworks-8A624D?style=flat-square&labelColor=EDE4CF" alt="frameworks" />
+<img src="https://img.shields.io/badge/tooling-697982?style=flat-square&labelColor=EDE4CF" alt="tooling" />
+<img src="https://img.shields.io/badge/experiments-8D7754?style=flat-square&labelColor=EDE4CF" alt="experiments" />
+
+<br />
+<br />
+
+<a href="https://loman.dev">
+  <img src="https://img.shields.io/badge/loman.dev-visit-30312D?style=flat-square&labelColor=C5B484" alt="loman.dev" />
+</a>
+
+<a href="https://github.com/its-loman">
+  <img src="https://img.shields.io/badge/@its--loman-follow-30312D?style=flat-square&logo=github&logoColor=F4EEDC&labelColor=75806B" alt="@its-loman" />
+</a>
 
 </div>
 
 ---
 
-## 🧠 About Me
+## Ⅰ. About
 
-I'm a senior front-end/software engineer with a background that spans **production-critical infrastructure**, **large-scale e-commerce**, and **modern web application development**.
+I'm a software engineer interested in the parts of the web that sit just beneath the surface — rendering, performance, architecture, tooling, and the small decisions that make software easier to live with.
 
-My engineering foundation started in systems and infrastructure, where I learned to think deeply about reliability, ownership, security, identity, and scale. Today, I bring that same systems mindset into front-end and product engineering: building user interfaces that are not only polished, but also maintainable, observable, performant, and production-ready.
+Most of my day-to-day work is on large customer-facing web applications, particularly e-commerce systems. I spend a lot of time thinking about front-end architecture, performance, maintainability, and what actually happens between writing some code and putting it in front of real people.
 
-I currently work on large customer-facing e-commerce systems, including checkout flows, subscription experiences, internationalization features, address validation workflows, and performance-focused improvements such as **code-splitting** and bundle optimization.
-
-I’m especially drawn to modern web architecture: **SSR, SSG, ISR, Islands Architecture, resumability, partial hydration, Core Web Vitals, and AI-assisted development workflows**.
+I like software that feels simple because somebody took the time to deal with the complicated parts.
 
 ---
 
-## 🚀 What I Care About
+## Ⅱ. Field notes
 
-* ⚡ Building fast, resilient, production-ready web experiences
-* 🧩 Designing maintainable front-end architecture that scales with teams
-* 🏝️ Exploring Islands Architecture, Astro, FreshJS, and Qwik
-* 📦 Improving performance through code-splitting, bundle analysis, and smarter delivery
-* 🧠 Using AI tools like Claude, ChatGPT, Copilot, and Cursor to accelerate high-quality engineering
-* 🤝 Owning work end-to-end: requirements, implementation, validation, communication, and delivery
-* 🛠️ Making systems easier for users, editors, clients, and engineers to trust
+<sub>FIELD NOTE No. L–002 · CURRENT INTERESTS</sub>
+
+Things I keep circling back to:
+
+**architecture & rendering**  
+`front-end architecture` · `SSR / SSG` · `islands` · `resumability`
+
+**performance**  
+`code-splitting` · `bundle optimization` · `browser performance`
+
+**systems & tooling**  
+`framework internals` · `developer tooling` · `reactive systems`
+
+<br />
+
+> **Current observation**
+>
+> The web keeps getting more capable while our abstractions keep getting heavier.  
+> I’m interested in the places where we can remove machinery instead of adding more of it.
+
+<sub><i>working theory — subject to revision</i></sub>
 
 ---
 
-## 🏆 GitHub Trophies
+## Ⅳ. Tool cabinet
 
-<div align="center">
+<sub>Things I work with, reach for, or spend entirely too much time poking at.</sub>
 
-![trophy](https://github-profile-trophy-unserori.vercel.app/?username=Ooze-Man&theme=algolia)
-
-</div>
-
----
-## 🛠️ Languages, Frameworks & Tools
-
-### Front-End
+### Languages
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=fff" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Solid-2C4F7C?style=for-the-badge&logo=solid&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Qwik-18B6F6?style=for-the-badge&logo=qwik&logoColor=fff" />
-  <img src="https://img.shields.io/badge/FreshJS-000?style=for-the-badge&logo=deno&logoColor=fff" />
+<img src="https://img.shields.io/badge/JavaScript-C6A95E?style=for-the-badge&logo=javascript&logoColor=292822" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-6E7E87?style=for-the-badge&logo=typescript&logoColor=F5EFE1" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Go-789196?style=for-the-badge&logo=go&logoColor=F5EFE1" alt="Go" />
+<img src="https://img.shields.io/badge/HTML-C07A56?style=for-the-badge&logo=html5&logoColor=F5EFE1" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-657985?style=for-the-badge&logo=css&logoColor=F5EFE1" alt="CSS" />
+</p>
+
+### Front end
+
+<p>
+<img src="https://img.shields.io/badge/Vue-74846B?style=for-the-badge&logo=vuedotjs&logoColor=F5EFE1" alt="Vue" />
+<img src="https://img.shields.io/badge/React-6D7880?style=for-the-badge&logo=react&logoColor=F5EFE1" alt="React" />
+<img src="https://img.shields.io/badge/Solid-687786?style=for-the-badge&logo=solid&logoColor=F5EFE1" alt="Solid" />
+<img src="https://img.shields.io/badge/Astro-8B6656?style=for-the-badge&logo=astro&logoColor=F5EFE1" alt="Astro" />
+<img src="https://img.shields.io/badge/Qwik-777177?style=for-the-badge&logo=qwik&logoColor=F5EFE1" alt="Qwik" />
+<img src="https://img.shields.io/badge/Fresh-4F5951?style=for-the-badge&logo=deno&logoColor=F5EFE1" alt="Fresh" />
 </p>
 
 ### Styling & UI
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff" />
-  <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=fff" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=fff" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-111?style=for-the-badge&logo=shadcnui&logoColor=fff" />
+<img src="https://img.shields.io/badge/SCSS-9B767E?style=for-the-badge&logo=sass&logoColor=F5EFE1" alt="SCSS" />
+<img src="https://img.shields.io/badge/Tailwind-6C8587?style=for-the-badge&logo=tailwindcss&logoColor=F5EFE1" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/shadcn/ui-4C4B46?style=for-the-badge&logo=shadcnui&logoColor=F5EFE1" alt="shadcn/ui" />
 </p>
 
-### Back-End & Full-Stack
+### Back end
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Express-111?style=for-the-badge&logo=express&logoColor=fff" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Deno-111?style=for-the-badge&logo=deno&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-737C63?style=for-the-badge&logo=nodedotjs&logoColor=F5EFE1" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-5A5952?style=for-the-badge&logo=express&logoColor=F5EFE1" alt="Express" />
+<img src="https://img.shields.io/badge/NestJS-945A59?style=for-the-badge&logo=nestjs&logoColor=F5EFE1" alt="NestJS" />
+<img src="https://img.shields.io/badge/Deno-55564F?style=for-the-badge&logo=deno&logoColor=F5EFE1" alt="Deno" />
 </p>
 
-### Tooling, Performance & Workflow
+### Workshop
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Webpack-1C78C0?style=for-the-badge&logo=webpack&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=fff" />
-  <img src="https://img.shields.io/badge/TurboRepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=fff" />
-
-  https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=fff
+<img src="https://img.shields.io/badge/Git-9B6451?style=for-the-badge&logo=git&logoColor=F5EFE1" alt="Git" />
+<img src="https://img.shields.io/badge/Azure_DevOps-697C87?style=for-the-badge&logo=azuredevops&logoColor=F5EFE1" alt="Azure DevOps" />
+<img src="https://img.shields.io/badge/Vite-786E8B?style=for-the-badge&logo=vite&logoColor=F5EFE1" alt="Vite" />
+<img src="https://img.shields.io/badge/Webpack-657A84?style=for-the-badge&logo=webpack&logoColor=F5EFE1" alt="Webpack" />
+<img src="https://img.shields.io/badge/Turborepo-8C675F?style=for-the-badge&logo=turborepo&logoColor=F5EFE1" alt="Turborepo" />
+<img src="https://img.shields.io/badge/Neovim-708064?style=for-the-badge&logo=neovim&logoColor=F5EFE1" alt="Neovim" />
 </p>
 
-### AI-Augmented Engineering
+### Assistants
 
 <p>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=fff" />
-  <img src="https://img.shields.io/badge/ChatGPT-111?style=for-the-badge&logo=openai&logoColor=fff" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-111?style=for-the-badge&logo=githubcopilot&logoColor=fff" />
-  <img src="https://img.shields.io/badge/Cursor-111?style=for-the-badge&logo=cursor&logoColor=fff" />
+<img src="https://img.shields.io/badge/Claude-A66E58?style=for-the-badge&logo=anthropic&logoColor=F5EFE1" alt="Claude" />
+<img src="https://img.shields.io/badge/ChatGPT-4E5953?style=for-the-badge&logo=openai&logoColor=F5EFE1" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/GitHub_Copilot-55534F?style=for-the-badge&logo=githubcopilot&logoColor=F5EFE1" alt="GitHub Copilot" />
+<img src="https://img.shields.io/badge/Cursor-4C4A45?style=for-the-badge&logo=cursor&logoColor=F5EFE1" alt="Cursor" />
 </p>
 
 ---
 
-## ⚡ Current Focus
+## Ⅴ. Selected specimens
 
-```txt
-Performance-first front-end engineering
-Modern SSR / SSG / Islands Architecture
-Code-splitting and bundle optimization
-Core Web Vitals
-Astro and FreshJS
-Qwik and resumability
-React / Next.js
-AI-assisted planning, refactoring, and delivery
-```
+<table>
+<tr>
 
----
+<td width="50%" valign="top">
 
-## 🧭 Engineering Philosophy
+<h3>🌿 Synapse</h3>
 
-I like software that feels simple on the surface because the complexity underneath was handled intentionally.
+<p>
+A front-end framework experiment centered around signals,
+component registration, immutable state, and rendering without a virtual DOM.
+</p>
 
-That means:
+<a href="https://github.com/its-loman/Synapse">examine →</a>
 
-* ship production-ready work, not just working code
-* investigate before assuming
-* communicate clearly with technical and non-technical people
-* optimize for long-term maintainability
-* respect performance as a product feature
-* use AI as leverage, not a crutch
-* own the outcome, not just the ticket
+</td>
 
----
+<td width="50%" valign="top">
 
-## 🌱 Open Source & Experiments
+<h3>🧭 Qwik Doc Viewer</h3>
 
-I’m currently exploring framework internals, performance-oriented rendering models, and developer tooling.
+<p>
+Experiments around Qwik, documentation tooling,
+framework ergonomics, and the modern web.
+</p>
 
-A few areas I’m especially interested in:
+<a href="https://github.com/its-loman/qwik-doc-viewer">examine →</a>
 
-* Qwik migration tooling and resumability
-* Astro and islands-based architecture
-* FreshJS and server-first rendering
-* custom front-end framework experiments
-* build tooling and monorepo optimization
-* AI-assisted developer experience
+</td>
 
----
+</tr>
 
-## 📌 Featured Projects
+<tr>
 
-### 🏝️ Qwik Doc Viewer
+<td width="50%" valign="top">
 
-Exploration around Qwik, documentation tooling, and modern framework ergonomics.
+<h3>⚙️ RsLib Framework</h3>
 
-[View repo](https://github.com/Ooze-Man/qwik-doc-viewer)
+<p>
+Framework and tooling exploration centered around
+modern JavaScript architecture.
+</p>
 
-### 🧠 Synapse
+<a href="https://github.com/its-loman/RsLib-Framework">examine →</a>
 
-A custom front-end framework experiment focused on signals, component registration, and rendering models.
+</td>
 
-[View repo](https://github.com/Ooze-Man/Synapse)
+<td width="50%" valign="top">
 
-### ⚙️ RsLib Framework
+<h3>☀️ Astro Demo</h3>
 
-Framework/tooling exploration with a focus on modern JavaScript architecture.
+<p>
+A place for poking at Astro, rendering strategies,
+and whatever part of the web seems interesting that day.
+</p>
 
-[View repo](https://github.com/Ooze-Man/RsLib-Framework)
+<a href="https://github.com/its-loman/AstroDemo">examine →</a>
 
-### 🚀 Astro Demo
+</td>
 
-Experiments with Astro and modern static/server-rendered web architecture.
+</tr>
+</table>
 
-[View repo](https://github.com/Ooze-Man/AstroDemo)
+## Ⅵ. Notes from the margins
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ooze-Man&show_icons=true&theme=radical&hide_border=true&rank_icon=github" alt="GitHub stats" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ooze-Man&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Ooze-Man&theme=radical&hide_border=true" alt="GitHub streak stats" />
-
-</div>
-
----
-
-## 🤝 What I'm Looking For
-
-I’m interested in work where performance, ownership, communication, and product quality matter.
-
-The best fit for me is a team building modern web experiences with:
-
-* React, Next.js, Astro, Vue, Qwik, or FreshJS
-* TypeScript and clean front-end architecture
-* performance-focused delivery
-* e-commerce, content, or product-heavy interfaces
-* AI-assisted engineering workflows
-* high trust, autonomy, and clear communication
-
-I enjoy working with teams that value engineers who can think across the whole system: user experience, browser performance, maintainability, infrastructure, delivery, and business impact.
-
----
-
-<div align="center">
-
-### “Fast is a feature. Maintainable is a feature. Ownership is the difference.”
+<sub>THINGS I'VE WRITTEN DOWN AND KEPT</sub>
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
+<sub>01 / PERFORMANCE</sub>
+
+### Performance is part of the product.
+
+Fast software doesn't just benchmark better. It feels better.
+
+<br />
+
+<sub>02 / ABSTRACTION</sub>
+
+### Good abstractions remove work.
+
+If an abstraction mostly gives us more vocabulary to remember, I'm not convinced it helped.
+
+<br />
+
+<sub>03 / UNDERSTANDING</sub>
+
+### Learn the system, not just the framework.
+
+Framework knowledge expires. Understanding rendering, state, networks, browsers, and software design tends to stick around.
+
+<br />
+
+<sub>04 / SHIPPING</sub>
+
+### A finished thing teaches you what a prototype can't.
+
+The awkward parts usually don't introduce themselves until somebody actually has to use it.
+
+<br />
+
+<sub>05 / OWNERSHIP</sub>
+
+### Own the outcome, not just the ticket.
+
+The implementation is only part of the job.
+
+---
+
+## Ⅶ. Activity
+
+<div align="center">
+
+<img
+  src="./profile/stats.svg"
+  height="165"
+  alt="Loman's GitHub statistics"
+/>
+
+<img
+  src="./profile/top-langs.svg"
+  height="165"
+  alt="Languages used by Loman"
+/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/pinwheel-small.png" width="64" alt="Loman pinwheel" />
+
+<br />
+<br />
+
+<sub><i>observe · tinker · understand</i></sub>
+
+<br />
+<br />
+
+<sub>
+notes, experiments, essays, and observations about code, systems, and the web
+</sub>
 
 </div>
